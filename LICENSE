@@ -1,0 +1,326 @@
+CERN Open Hardware Licence Version 2 - Strongly Reciprocal
+
+Preamble
+
+CERN has developed this licence to promote collaboration among
+hardware designers and to provide a legal tool which supports the
+freedom to use, study, modify, share and distribute hardware designs
+and products based on those designs. Version 2 of the CERN Open
+Hardware Licence comes in three variants: this licence, CERN-OHL-S
+(Strongly Reciprocal); and its other variants CERN-OHL-W (Weakly
+Reciprocal) and CERN-OHL-P (Permissive).
+
+The CERN-OHL-S is copyright CERN 2020. Anyone is welcome to use it, in
+unmodified form only.
+
+Use of this Licence does not imply any endorsement by CERN of any
+Licensor or their design, nor does it imply any involvement by CERN in
+their development.
+
+
+1 Definitions
+
+  1.1 'Licence' means this CERN-OHL-S.
+
+  1.2 'Compatible Licence' means
+
+    a) any earlier version of the CERN Open Hardware licence, or
+
+    b) any version of the CERN-OHL-S, or
+
+    c) any licence which permits You to treat the Source to which it
+       applies as licensed under CERN-OHL-S provided that on such
+       treatment the licence applied to such Source meets the
+       conditions in section 8.4.
+
+  1.3 'Source' means information such as design materials or digital
+      code which can be applied to Make or test a Product or to
+      prepare a Product for use, Conveyance or sale, regardless of its
+      medium or how it is expressed. It may include Notices.
+
+  1.4 'Covered Source' means Source that is explicitly made available
+      under this Licence.
+
+  1.5 'Product' means any device, component, work or physical object,
+      whether in finished or intermediate form, arising from the use,
+      application or processing of Covered Source.
+
+  1.6 'Make' means to create or configure something, whether by
+      manufacture, assembly, compiling, loading or applying Covered
+      Source or another Product or otherwise.
+
+  1.7 'Available Component' means any part, sub-assembly, library or
+      physical or virtual component that meets at least one of the
+      following conditions:
+
+    a) is licensed to You as Complete Source under a Compatible
+       Licence; or
+
+    b) is available, at the time a Product or the relevant part of a
+       Product is first Conveyed, to You and any other prospective
+       licensees
+
+      i) as a physical part with sufficient rights and information
+         (including any configuration and programming files and
+         information about its characteristics and interfaces)
+         to enable it either to be Made itself, or to be sourced and
+         used to Make the Product; or
+
+      ii) as part of the normal distribution of a tool used to design
+          or Make the Product.
+
+  1.8 'External Material' means anything (including Source) which is
+      not Covered Source and which is used or applied to or in
+      connection with Covered Source, but which is not by virtue of
+      that use or application itself made subject to this Licence,
+      such as a tool, operating system, library, or an Available
+      Component.
+
+  1.9 'Complete Source' means the set of all Source necessary to Make
+      a Product, in the preferred form for making modifications,
+      including necessary installation and interfacing information
+      both for the Product, and for any included Available Components.
+      If the format is proprietary, it must also be made available in
+      a format (if the proprietary tool can create it) which is
+      viewable with a tool available to potential licensees and
+      licensed under a licence approved by the Free Software
+      Foundation or the Open Source Initiative. Complete Source need
+      not include the Source of any Available Component, provided that
+      You include in the Complete Source sufficient information to
+      enable a recipient to Make or source and use the Available
+      Component to Make the Product.
+
+  1.10 'Source Location' means a location where a Licensor has placed
+       Covered Source, and which that Licensor reasonably believes
+       will remain easily accessible for at least three years.
+
+  1.11 'Notice' means copyright, acknowledgement and trademark notices,
+       Source Location references, modification notices (subsection
+       3.3(b)) and all notices that refer to this Licence and to the
+       disclaimer of warranties that are included in the Covered
+       Source.
+
+  1.12 'Licensee' or 'You' means any person exercising rights under
+       this Licence.
+
+  1.13 'Licensor' means a natural or legal person who creates or
+       modifies Covered Source. A person may be a Licensee and a
+       Licensor at the same time.
+
+  1.14 'Convey' means to communicate to the public or distribute.
+
+
+2 Applicability
+
+  2.1 You accept this Licence each and every time You use any part of
+      the Covered Source. You acknowledge that, save as expressly
+      provided in this Licence, this Licence is not granted under
+      patent rights of any Licensor and that no patent rights are
+      granted under this Licence other than as expressly set out in
+      this Licence.
+
+  2.2 You may use, copy, share and distribute the Covered Source and
+      Make Products subject to this Licence.
+
+  2.3 You must ensure that all Covered Source, Products and Conveyed
+      copies of Covered Source carry the relevant Notices.
+
+  2.4 This Licence does not extend to any part of a Product that does
+      not arise from the use, application or processing of Covered
+      Source.
+
+
+3 Copying, Modifying and Conveying Covered Source
+
+  3.1 You may copy and Convey verbatim copies of Covered Source, in
+      any medium, provided You retain all Notices.
+
+  3.2 You may modify Covered Source, other than Notices, provided that,
+      on each occasion that You modify Covered Source You apply this
+      Licence to the modified Covered Source. You may only delete
+      Notices if You are expressly authorised to do so by the
+      relevant Licensor.
+
+  3.3 Provided that You comply with the requirements of this Licence,
+      You may Convey modified Covered Source under section 3.2,
+      provided that
+
+    a) You retain Notices as required in subsection 3.2;
+
+    b) You add to the modified Covered Source a notice of the fact
+       that You have modified the Covered Source, with the date and
+       brief description of how You have modified it;
+
+    c) You add Source Location references for the modified Covered
+       Source if You have a Source Location for the Covered Source
+       from which You created the modified Covered Source, and add
+       the same for the modified Covered Source if You have a Source
+       Location for it; and
+
+    d) You license the modified Covered Source under the terms and
+       conditions of this Licence (or, as set out in section 8.4, a
+       later version, if permitted by the licence of the original
+       Covered Source).
+
+  Such modified Covered Source must be licensed as a whole under this
+  Licence, with prominent notices stating that it is released under
+  this Licence and including the text of, or the URI for, this
+  Licence.
+
+
+4 Making and Conveying Products
+
+  You may Make Products, and/or Convey them, provided that You either
+  provide each recipient with a copy of the Complete Source or ensure
+  that each recipient is notified of the Source Location of the
+  Complete Source. That Complete Source is Covered Source, and You
+  must accordingly satisfy Your obligations set out in section 3. If
+  specified in a Notice, the Product must visibly and securely display
+  the Source Location on it or its packaging or documentation in the
+  manner specified in that Notice.
+
+    a) Where You Convey a Product which incorporates External Material,
+       the Complete Source for that Product which You are required to
+       provide under section 4 need not include any Source for the
+       External Material.
+
+    b) Where You Convey or Make a Product, then to the extent that
+       they are validly held, You grant every recipient of that
+       Product, and of any Product which a recipient Makes from the
+       Complete Source, on a perpetual, worldwide, non-exclusive,
+       royalty-free, irrevocable basis, a licence under any patents
+       which You hold which would otherwise be infringed by the
+       implementation of the Covered Source or which You have the
+       right to license to make, have made, use, sell, offer for sale,
+       import and otherwise dispose of the Product.
+
+
+5 Research and Development
+
+  You may Convey Covered Source, modified Covered Source or Products to
+  a legal entity carrying out development, testing or quality assurance
+  work on Your behalf provided that the work is performed on terms
+  which prevent the entity from using or distributing the Covered
+  Source or Products other than to You or in compliance with this
+  Licence.
+
+
+6 DISCLAIMER AND LIABILITY
+
+  6.1 DISCLAIMER OF WARRANTY -- The Covered Source and any Products
+      are provided 'as is' and any express or implied warranties,
+      including, but not limited to, implied warranties of
+      merchantability, of satisfactory quality, non-infringement of
+      third party rights, and fitness for a particular purpose or use
+      are disclaimed in respect of any Source or Product to the
+      maximum extent permitted by law. The Licensor makes no
+      representation that any Source or Product does not or will not
+      infringe any patent, copyright, trade secret or other
+      proprietary right. The entire risk as to the use, quality, and
+      performance of any Source or Product shall be with You and not
+      the Licensor. This disclaimer of warranty is an essential part
+      of this Licence and a condition for the grant of any rights
+      granted under this Licence.
+
+  6.2 EXCLUSION AND LIMITATION OF LIABILITY -- To the maximum extent
+      permitted under applicable law, the Licensor shall not be liable
+      for any direct, indirect, incidental, special, exemplary,
+      punitive or consequential damages of any character including,
+      without limitation, damages for loss of goodwill, work stoppage,
+      computer failure or malfunction, or any and all other damages or
+      losses arising out of or in connection with this Licence or the
+      use of the Covered Source or any Product, even if You or the
+      Licensor have been advised of the possibility of such damages.
+
+  6.3 You agree that, where a court holds that the limitations of
+      liability or warranty disclaimers contained in this Licence are
+      unenforceable for whatever reason, the limitations and
+      disclaimers shall be enforceable to the maximum extent permitted
+      by applicable law, and the remainder of this Licence shall
+      continue in full force and effect.
+
+
+7 Patents
+
+  7.1 Subject to the terms and conditions of this Licence, each
+      Licensor grants to You a perpetual, worldwide, non-exclusive,
+      royalty-free, irrevocable (except as stated in this section)
+      patent licence to Make, have Made, use, offer to sell, sell,
+      import and otherwise transfer the Covered Source and Products,
+      where such licence applies only to those patent claims
+      licensable by such Licensor that are necessarily infringed by
+      the exercise of rights under this Licence in respect of the
+      Covered Source or Products.
+
+  7.2 If You institute patent litigation against any entity (including
+      a cross-claim or counterclaim in a lawsuit) alleging that the
+      Covered Source or a Product constitutes direct or contributory
+      patent infringement, then any patent licences granted to You
+      under this Licence for that Covered Source or Product shall
+      terminate as of the date such litigation is filed.
+
+
+8 General
+
+  8.1 If any provisions of this Licence are or subsequently become
+      invalid or unenforceable for any reason, the remaining
+      provisions shall remain effective.
+
+  8.2 You shall not use any of the name (including acronyms and
+      abbreviations), image, or logo by which the Licensor or CERN is
+      known, except where needed to comply with section 3, or where
+      the use is otherwise allowed by law. Any such permitted use
+      shall be factual and shall not be made so as to suggest any kind
+      of endorsement or implication of involvement by the Licensor or
+      its personnel.
+
+  8.3 CERN may publish updated versions and variants of this Licence
+      which it considers to be in the spirit of this version, but may
+      have different provisions to address new problems or concerns.
+      Such versions and/or variants will have a similar name, but a
+      distinguishing version number or variant identifier. If a
+      Licensor has indicated that any later version or variant of this
+      Licence may be used in respect of particular Covered Source, You
+      may apply the terms of any such later version or variant to that
+      Covered Source.
+
+  8.4 This Licence shall be governed by and construed in accordance
+      with the law applicable in the jurisdiction in which the
+      Licensor habitually resides or maintains its principal place of
+      business or, if a natural person, where they reside or, in
+      either case, if there is no such jurisdiction, by the laws of
+      Switzerland. Disputes shall be settled by the competent courts
+      of the jurisdiction by which this Licence is governed.
+
+  8.5 You may treat Covered Source licensed under CERN-OHL-S as
+      licensed under CERN-OHL-W if and only if all the Available
+      Components used in or with the Covered Source are licensed under
+      CERN-OHL-S or a Compatible Licence as defined in CERN-OHL-W.
+
+----
+
+How to apply this licence to your design
+
+To apply this licence to source which you have created, place the
+following notice in each file, modifying the bracketed information as
+appropriate:
+
+  Copyright [year] [name of copyright holder] <email or other contact>
+
+  This source describes Open Hardware and is licensed under the
+  CERN-OHL-S v2.
+
+  You may redistribute and modify this source and make products using
+  it under the terms of the CERN-OHL-S v2 (https://ohwr.org/cern_ohl_s_v2.txt).
+
+  This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY,
+  INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A
+  PARTICULAR PURPOSE. Please see the CERN-OHL-S v2 for applicable
+  conditions.
+
+  Source location: [URL of your repository]
+
+  As per CERN-OHL-S v2 section 4, should You produce hardware based on
+  this source, You must where practicable maintain the Source Location
+  visible on the external case of the device or other product you make
+  using this source.
