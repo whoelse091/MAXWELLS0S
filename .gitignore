@@ -1,0 +1,23 @@
+# KiCad
+*-bak
+*.bak
+fp-info-cache
+*.lck
+~*.lck
+_autosave-*
+*.kicad_prl
+
+# Firmware build
+.pio/
+build/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
