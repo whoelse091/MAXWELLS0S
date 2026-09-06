@@ -12,19 +12,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/hardware-CERN--OHL--S--2.0-blue">
-  <img src="https://img.shields.io/badge/status-work_in_progress-orange">
-  <img src="https://img.shields.io/badge/RESILIENCE-FIRST-black">
+  <img src="https://img.shields.io/badge/status-in_testing-yellow">
 </p>
 
----
-
-## ⚠️ Safety disclaimer
-
-Maxwell SOS is an **experimental, open-source project**. It is **not** a certified
-safety device and does **not** replace a PLB/EPIRB on 406 MHz (COSPAS–SARSAT).
-A LoRa mesh does **not** guarantee message delivery — it depends on repeaters being
-in range. Never rely on this device as your only means of rescue. You are responsible
-for complying with local ISM-band regulations (EU868 / US915 / etc.).
 
 ---
 
@@ -45,9 +35,50 @@ with no cellular coverage — delivered directly to a mountain rescue station ov
 **Satellite fallback:** only *one* repeater in the mesh needs a satellite module —
 it provides an uplink for the entire network.
 
+
+## Why a separate project (vs. Meshtastic)?
+
+Meshtastic is a great general-purpose LoRa mesh — text chat, position sharing,
+telemetry, channels, encryption, MQTT bridging, phone pairing. That generality is
+the whole point of it, but it also means the protocol carries a lot of machinery an
+emergency beacon never needs.
+
+Maxwell SOS does exactly one thing: get a distress call + GPS fix out, reliably, on
+the worst day. Stripping everything an SOS doesn't need lets us optimize hard for that:
+
+- **One message type, not a chat stack.** No channels, telemetry, or app pairing —
+  a tiny fixed SOS frame means shorter airtime, higher spreading factors, and more
+  range per hop.
+- **Purpose-built repeaters.** Solar, always-on, mounted on the slopes to relay the
+  SOS peak-to-peak — not a hiker's phone-tethered node.
+- **Delivery to a rescue station, not a group chat.** The mesh terminates at a
+  Mountain Rescue endpoint.
+- **Satellite fallback by design.** One repeater with a sat module uplinks the entire
+  mesh where no ground path exists.
+
+You *could* bolt an SOS onto Meshtastic — but you'd drag its whole feature set along
+to do it. Maxwell starts from the emergency case and builds only that.
+
 ---
 
 ## Hardware
+
+Core of the beacon / repeater node:
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/PCB_BARE.jpg" alt="Bare PCB, rev. A" width="100%">
+      <br>
+      <sub><b>Bare PCB</b> — rev. A, as received from fab</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/PCB_ASSEMBLED.jpg" alt="Assembled node" width="100%">
+      <br>
+      <sub><b>Assembled</b> — hand-soldered first article</sub>
+    </td>
+  </tr>
+</table>
 
 Core of the beacon / repeater node:
 
@@ -64,21 +95,47 @@ Full bill of materials lives in [`hardware/`](hardware/).
 ## Repository structure
 
 ```
-maxwell-sos/
-├── assets/      logo, renders, photos
-├── hardware/    KiCad sources, BOM, fabrication outputs
-├── docs/        documentation
-├── protocol/    mesh protocol specification
-└── LICENSE
+MAXWELLS0S/
+├── assets/                 logo, renders, photos
+├── docs/                   documentation
+├── hardware/               KiCad sources, schematic, BOM
+│   └── WEARBALE-DEVICE/    wearable beacon (schematic + README)
+├── protocol/               mesh protocol specification
+├── .gitignore
+├── LICENSE
+└── README.md
 ```
 
 ---
 
 ## Status
 
-🚧 Active development. Hardware and protocol are still evolving — expect breaking changes.
+✅ **Hardware design done — now in testing.**
+The beacon schematic is complete and under bench testing.
+Detailed test results, firmware and full documentation are coming a bit later.
 
 ---
+
+## Roadmap
+
+- [x] Wearable beacon — schematic complete, in bench testing
+- [ ] Relay / gateway node — hardware design
+- [ ] Firmware — SOS frame, mesh relay, low-power sleep
+- [ ] Field test — multi-hop range + solar endurance
+- [ ] Satellite uplink module
+- [ ] Rescue-station receiver
+
+
+## ⚠️ Safety disclaimer
+
+Maxwell SOS is an **experimental, open-source project**. It is **not** a certified
+safety device and does **not** replace a PLB/EPIRB on 406 MHz (COSPAS–SARSAT).
+A LoRa mesh does **not** guarantee message delivery — it depends on repeaters being
+in range. Never rely on this device as your only means of rescue. You are responsible
+for complying with local ISM-band regulations (EU868 / US915 / etc.).
+
+---
+
 
 ## License
 

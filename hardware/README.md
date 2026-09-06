@@ -1,12 +1,12 @@
 # Tourist Beacon — Hardware
 
-Schematic: [`Schematic-maxwell.pdf`](Schematic-maxwell.pdf)
+Schematic: [`Schematic-maxwell.pdf`](WEARBALE-DEVICE/Schematic-maxwell.pdf)
 
 The tourist beacon is the device a hiker carries. One button (`SW1A`) sends an SOS
 with GPS coordinates over LoRa. No configuration, no display, no pairing.
 
 > Part of the **Maxwell SOS** project. This document covers the **wearable beacon** only.
-> The relay/gateway node is a separate device — see [`../relay-node/`](../relay-node/) (in design).
+> The relay/gateway node is a separate device and is still in design.
 
 ## Functional blocks
 
