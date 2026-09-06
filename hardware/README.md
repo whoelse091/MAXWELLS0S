@@ -1,8 +1,12 @@
 # Tourist Beacon — Hardware
 
-Schematic: [`beacon_schematic.pdf`](beacon_schematic.pdf)
+Schematic: [`Schematic-maxwell.pdf`](Schematic-maxwell.pdf)
 
-The tourist beacon is the device a hiker carries. One button (`SW1A`) sends an SOS with GPS coordinates over LoRa. No configuration, no display, no pairing.
+The tourist beacon is the device a hiker carries. One button (`SW1A`) sends an SOS
+with GPS coordinates over LoRa. No configuration, no display, no pairing.
+
+> Part of the **Maxwell SOS** project. This document covers the **wearable beacon** only.
+> The relay/gateway node is a separate device — see [`../relay-node/`](../relay-node/) (in design).
 
 ## Functional blocks
 
@@ -10,7 +14,7 @@ The tourist beacon is the device a hiker carries. One button (`SW1A`) sends an S
 |---|---|---|
 | **U1** | RAK3172 (STM32WL) | MCU + LoRa transceiver. Runs the SOS firmware and the radio. |
 | **U2** | u-blox SAM-M10Q-00B | GNSS receiver (four constellations, anti-jamming / anti-spoofing). |
-| **U3** | TI BQ25185DLHR | Single-cell battery charger (solar / USB input). |
+| **U3** | TI BQ25185 | Single-cell battery charger (solar / USB input). |
 | **U4** | TI TPS631010YBGR | Buck-boost regulator → 3.3 V system rail. |
 | **BT1** | Backup cell | GNSS backup supply (`V_BCKP`) for fast re-fix. |
 | **SW1A** | Button | SOS trigger (on `PA11/SDA`). |
@@ -25,7 +29,7 @@ The tourist beacon is the device a hiker carries. One button (`SW1A`) sends an S
 - Input: +5 V → Output: +BATT
 
 **Regulator (U4 — TPS631010)**
-- `L_PEAK ≈ 0.724 A` at V_IN = 2.5 V, V_OUT = 3.3 V, I_OUT = 400 mA, L = 1 µH, η ≈ 0.9
+- `L_PEAK ≈ 0.724 A` at V_IN = 2.6 V, V_OUT = 3.3 V, I_OUT = 400 mA, L = 1 µH, η ≈ 0.9
 
 **Battery voltage sense**
 - R11 / R12 divider into `BAT_M`
@@ -41,39 +45,40 @@ The tourist beacon is the device a hiker carries. One button (`SW1A`) sends an S
 | SWDIO / SWCLK (J2) | STM32_PROG | Programming / debug |
 | RST, BOOT0 | RST / BOOT | Reset and boot select |
 
-## BOM (skeleton — fill in package/MPN/qty)
+## BOM (skeleton — fill in package / MPN / qty)
 
 | Ref | Value / Part | Package | Notes |
 |---|---|---|---|
 | U1 | RAK3172 | module | STM32WL + LoRa |
 | U2 | SAM-M10Q-00B | LGA | u-blox GNSS |
-| U3 | BQ25185DLHR | — | charger |
+| U3 | BQ25185 | — | charger |
 | U4 | TPS631010YBGR | — | buck-boost |
 | L1 | 1 µH | — | regulator inductor |
 | R8 | 600 Ω | — | sets charge current |
 | R10, R13 | 220 Ω | — | LED current limit |
 | R11, R12 | 100 kΩ | — | battery sense divider |
 | C2 | 47 µF | — | regulator output |
-| C6 | 100 µF | — | MCU bulk |
+| C6 | 47 µF | — | MCU bulk |
+| C7 | 1 µF | — | MCU decoupling |
 | BT1 | backup cell | — | GNSS V_BCKP |
 | SW1A | button | — | SOS |
 | D2, D3 | LED | — | status |
 
 ## Battery
 
-The **tourist beacon** uses a **LiFePO4** cell, charged through the BQ25185 (U3).
-
-The battery chemistry for the **relay/gateway nodes is not yet decided.** Candidates under consideration for cold-weather operation:
-
-- **2S LTO** (e.g. Yinlong 40 Ah) + **BQ24650** MPPT + 10 W solar — charging down to −30 °C.
-- **Li-SOCl₂** primary reserve (Tadiran / EVE ER34615) via **LTC4412** OR-ing.
+The tourist beacon uses a single **LiFePO4** cell, charged through the BQ25185 (U3).
+LiFePO4 is chosen for its safety, flat discharge curve, and cold-weather tolerance —
+fitting for a device carried in the mountains.
 
 ## Open items
 
-- [ ] Relay node power chain (solar charger + battery) schematic.
-- [ ] Decide relay/gateway node battery chemistry (see Battery above).
+- [ ] Fix `BAT_M` net mismatch (divider midpoint is labelled `BAT_N`) — ADC sense is not connected.
+- [ ] Add `BOOT0` pulldown (10 kΩ to GND) — boot level currently undefined.
+- [ ] Add filter cap (~100 nF) at the R11/R12 divider node for stable ADC sampling.
+- [ ] Confirm RAK3172 antenna: `RF` pin is `No-Connect` — verify the module variant carries an onboard antenna/u.FL.
 - [ ] Final SOS destination: GSM gateway vs. satellite vs. base station.
 
 ## License
 
-Hardware in this directory is licensed under **CERN-OHL-S v2**. See the top-level [`LICENSE`](../LICENSE).
+Hardware in this directory is licensed under **CERN-OHL-S v2**.
+See the top-level [`LICENSE`](../LICENSE).
