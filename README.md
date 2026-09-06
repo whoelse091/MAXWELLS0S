@@ -65,6 +65,23 @@ to do it. Maxwell starts from the emergency case and builds only that.
 
 Core of the beacon / repeater node:
 
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/PCB_BARE.jpg" alt="Bare PCB, rev. A" width="100%">
+      <br>
+      <sub><b>Bare PCB</b> — rev. A, as received from fab</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/PCB_ASSEMBLED.jpg" alt="Assembled node" width="100%">
+      <br>
+      <sub><b>Assembled</b> — hand-soldered first article</sub>
+    </td>
+  </tr>
+</table>
+
+Core of the beacon / repeater node:
+
 - **Radio + MCU** — RAK3172 (STM32WL): LoRa transceiver with integrated MCU
 - **GNSS** — u-blox SAM-M10Q: position fix for the distress call
 - **Solar charging** — TI BQ25185: LiFePO4 charge management
