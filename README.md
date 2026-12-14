@@ -92,6 +92,20 @@ Full bill of materials lives in [`hardware/`](hardware/).
 
 ---
 
+## Measurements & tests
+
+> 🔬 **In progress.** Bench measurements will be taken with an oscilloscope;
+> results, scope captures and test setups will be published here.
+> Raw captures go to [`tests/`](tests/).
+
+| # | Test | Instrument | Result | Capture |
+|---|------|------------|--------|---------|
+| 1 | | Oscilloscope | — | — |
+| 2 | | Oscilloscope | — | — |
+| 3 | | Oscilloscope | — | — |
+
+---
+
 ## Repository structure
 
 ```
@@ -101,6 +115,7 @@ MAXWELLS0S/
 ├── hardware/               KiCad sources, schematic, BOM
 │   └── WEARBALE-DEVICE/    wearable beacon (schematic + README)
 ├── protocol/               mesh protocol specification
+├── tests/                  bench measurements, oscilloscope captures
 ├── .gitignore
 ├── LICENSE
 └── README.md
