@@ -104,6 +104,12 @@ Full bill of materials lives in [`hardware/`](hardware/).
 | 2 | | Oscilloscope | — | — |
 | 3 | | Oscilloscope | — | — |
 
+<p align="center">
+  <img src="tests/power-3v3-ripple/2026-12-25/01_sawtooth_overview_10us_bw20.jpg" alt="+3.3 V rail, PFM sawtooth" width="380">
+  <img src="tests/power-3v3-ripple/2026-12-25/07_ringing_cursorY_100ns_fullbw.jpg" alt="+3.3 V rail, switching ringing" width="380">
+  <br><sub>+3.3 V rail at C2: PFM sawtooth (left) and ~23 MHz switching ringing at full bandwidth (right)</sub>
+</p>
+
 ---
 
 ## Repository structure

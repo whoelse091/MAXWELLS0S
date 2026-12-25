@@ -48,17 +48,74 @@ Switching ringing after every pulse:
 
 ### Captures
 
-| # | File | What | Reading |
-|---|---|---|---|
-| 01 | [01_sawtooth_overview_10us_bw20.jpg](01_sawtooth_overview_10us_bw20.jpg) | Sawtooth pattern, 10 µs/div | PkPk avg 71 mV / max 102 mV, RMS ~11–12 mV |
-| 02 | [02_sawtooth_cursorY_10us_bw20.jpg](02_sawtooth_cursorY_10us_bw20.jpg) | Y cursors on the largest tooth | 54.8 mV (bottom cursor ~2 mV below the trace → ~52–55 mV) |
-| 03 | [03_sawtooth_cursorX_10us_bw20.jpg](03_sawtooth_cursorX_10us_bw20.jpg) | X cursors between two bursts | 62.6 µs → 16.0 kHz |
-| 04 | [04_pulse_500ns_bw20.jpg](04_pulse_500ns_bw20.jpg) | One switching pulse, 500 ns/div | edge spike at t=0, ringing starts ~0.6–0.7 µs later and lasts ~1 µs. Cursors on this frame are not meaningful |
-| 05 | [05_pulse_width_cursorX_500ns_bw20.jpg](05_pulse_width_cursorX_500ns_bw20.jpg) | Width of the first spike | ~210 ns |
-| 06 | [06_ringing_freq_cursorX_100ns_bw20.jpg](06_ringing_freq_cursorX_100ns_bw20.jpg) | Ringing, 100 ns/div, cursors on adjacent peaks | 42 ns → 23.8 MHz |
-| 07 | [07_ringing_cursorY_100ns_fullbw.jpg](07_ringing_cursorY_100ns_fullbw.jpg) | Ringing, full BW, Y cursors on the first peaks | 130 mV pp, ~23 MHz (re-taken the same evening with cursors on the trace) |
-| 08 | [08_ringing_stats_100ns_fullbw.jpg](08_ringing_stats_100ns_fullbw.jpg) | Ringing, full BW, statistics over 204 triggers | PkPk avg 112 mV, max 150 mV |
-| 09 | [09_overview_stats_10us_fullbw.jpg](09_overview_stats_10us_fullbw.jpg) | Full BW overview, 10 µs/div, 263 triggers | PkPk avg 118 mV, max 154 mV, RMS ~3.3 mV |
+**Series A** — BW limit 20 MHz, 10 mV/div
+
+#### 01 · Sawtooth overview
+<sub>10 µs/div · BW 20 MHz</sub>
+
+<img src="01_sawtooth_overview_10us_bw20.jpg" alt="01 Sawtooth overview" width="720">
+
+PkPk avg **71 mV** / max 102 mV, RMS **~11–12 mV**.
+
+#### 02 · Sawtooth height — Y cursors
+<sub>10 µs/div · BW 20 MHz</sub>
+
+<img src="02_sawtooth_cursorY_10us_bw20.jpg" alt="02 Sawtooth height — Y cursors" width="720">
+
+**54.8 mV** on the largest tooth (bottom cursor ~2 mV below the trace → ~52–55 mV).
+
+#### 03 · Burst interval — X cursors
+<sub>10 µs/div · BW 20 MHz</sub>
+
+<img src="03_sawtooth_cursorX_10us_bw20.jpg" alt="03 Burst interval — X cursors" width="720">
+
+**62.6 µs → 16.0 kHz** between two bursts.
+
+#### 04 · One switching pulse
+<sub>500 ns/div · BW 20 MHz</sub>
+
+<img src="04_pulse_500ns_bw20.jpg" alt="04 One switching pulse" width="720">
+
+Edge spike at t = 0, ringing starts ~0.6–0.7 µs later and lasts ~1 µs. Cursors on this frame are not meaningful.
+
+#### 05 · Width of the first spike
+<sub>500 ns/div · BW 20 MHz</sub>
+
+<img src="05_pulse_width_cursorX_500ns_bw20.jpg" alt="05 Width of the first spike" width="720">
+
+**~210 ns**.
+
+#### 06 · Ringing frequency
+<sub>100 ns/div · BW 20 MHz</sub>
+
+<img src="06_ringing_freq_cursorX_100ns_bw20.jpg" alt="06 Ringing frequency" width="720">
+
+**42 ns → 23.8 MHz** between adjacent peaks.
+
+---
+
+**Series B** — full bandwidth, probe ×10, 50 mV/div
+
+#### 07 · Ringing amplitude, full bandwidth
+<sub>100 ns/div · full BW · ×10</sub>
+
+<img src="07_ringing_cursorY_100ns_fullbw.jpg" alt="07 Ringing amplitude, full bandwidth" width="720">
+
+**130 mV pp** on the first peaks, ~23 MHz.
+
+#### 08 · Ringing statistics, full bandwidth
+<sub>100 ns/div · full BW · 204 triggers</sub>
+
+<img src="08_ringing_stats_100ns_fullbw.jpg" alt="08 Ringing statistics, full bandwidth" width="720">
+
+PkPk avg **112 mV**, max **150 mV**.
+
+#### 09 · Rail overview, full bandwidth
+<sub>10 µs/div · full BW · 263 triggers</sub>
+
+<img src="09_overview_stats_10us_fullbw.jpg" alt="09 Rail overview, full bandwidth" width="720">
+
+PkPk avg **118 mV**, max **154 mV**, RMS **~3.3 mV**.
 
 The low-current pattern (single pulses at 80.6 kHz, ±1–2 mV between them, spikes ~40 mV pp at BW 20 MHz)
 was measured on 2026-12-20 with the same setup; those frames were photographed with a phone and are not stored here.
