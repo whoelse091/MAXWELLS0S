@@ -100,7 +100,7 @@ Full bill of materials lives in [`hardware/`](hardware/).
 
 | # | Test | Instrument | Result | Capture |
 |---|------|------------|--------|---------|
-| 1 | | Oscilloscope | — | — |
+| 1 | +3.3 V rail ripple (TPS631010, C2) | Hantek DSO2D15 | sawtooth ~52–55 mV pp (PFM bursts ~16–19 kHz); switching ringing ~23 MHz, ~110 mV pp typ. / 150 mV max (full BW); RMS ~3 mV | [tests/power-3v3-ripple/2026-12-25](tests/power-3v3-ripple/2026-12-25/) |
 | 2 | | Oscilloscope | — | — |
 | 3 | | Oscilloscope | — | — |
 
